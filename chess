@@ -65,7 +65,7 @@ def play():
         print(board)
         print("\n")
 
-        if board.turn == chess.WHITE:
+        if board.turn == chess.WHITE: 
             move = input("Your move (e.g. e2e4): ")
             try:
                 board.push_uci(move)
